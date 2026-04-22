@@ -1,0 +1,17 @@
+.sidebar {
+  display: flex;
+  padding: 24px 0;
+  background-color: white;
+  border-right: 1px solid gray;
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    a {
+      padding: 8px 32px;
+      color: black;
+    }
+  }
+}

@@ -1,0 +1,26 @@
+@use "scss-reset";
+
+* {
+  font-family: "Poppins", sans-serif !important;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1000px;
+  width: 100%;
+  height: 100%;
+  padding: 0 24px;
+  margin: 0 auto;
+}
